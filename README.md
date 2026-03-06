@@ -71,8 +71,8 @@ shopflow/
 │       └── docker_push.groovy
 │
 |
-|__ Watch-Implementation-Video       # project implementation video
-|    |---see videos and image file of my project
+├── Watch-Implementation-Video       # project implementation video
+|   └── see videos and image file of my project
 |
 ├── Jenkinsfile                      # CI pipeline
 ├── docker-compose.yml               # Local development stack
