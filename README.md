@@ -70,6 +70,10 @@ shopflow/
 │       ├── docker_build.groovy
 │       └── docker_push.groovy
 │
+|
+|__ Watch-Implementation-Video       # project implementation video
+|    |---see videos and image file of my project
+|
 ├── Jenkinsfile                      # CI pipeline
 ├── docker-compose.yml               # Local development stack
 └── db-setup.sh                      # MongoDB seed script
